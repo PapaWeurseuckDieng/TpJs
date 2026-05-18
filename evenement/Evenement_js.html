@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button onclick="alert('Button clicked!')" id="mouseButton">Click me</button>
+    <button id="myButton">Click me</button>
+    <script>
+      const button = document.getElementById("myButton");
+      button.onclick = function () {
+        //   alert('Button clicked!');
+        document.body.style.background = "red";
+      };
+      const button1 = document.getElementById("mouseButton");
+      button1.addEventListener("mouseover", function () {
+        button1.style.backgroundColor = "yellow";
+      });
+      button1.addEventListener("mouseout", function () {
+        button1.style.backgroundColor = "";
+      });
+    </script>
+  </body>
+</html>
